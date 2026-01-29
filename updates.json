@@ -1,0 +1,111 @@
+[
+    {
+        "title":"Bug Fixes/ a few reworks",
+        "date": 1714538250443,
+        "description": [
+            "Should've fixed infinite twitch embed bugs",
+            "Tuned tailbite angle (might result in more side-bites visually)",
+            "Fixed XP deletion in arena",
+            "TEMP: Readded lake to the right of the volcano",
+            "NERF : Fire damage between two black dragons",
+            "NERF/BUFF : Dino ability changed, when using ability charge takes time to gain momentum",
+            "NERF : Ice monster ability speed & prey damage nerfed.",
+            "BUFF : Sea Monster air bar buffed by 33%",
+            "BUFF : Several rares had their health buffed",
+            "FIX : Fixed black dragon affected severly by burning",
+            "REWORK/BUFF : Phoenix ability brought back again, has better speed in flight",
+            "FIX : Don't Keep Session ID is correctly in the settings now.",
+            "NERF : Nerfed shared xp damage requirement for anti steal from 1% to 5%",
+            "BUFF : Same tier boost from anti steal shared xp is increased from 1.25x to 2x"
+        ]
+
+    },
+    {
+        "title":"BD rework",
+        "date":1714492812641,
+        "description":[
+            "Changed <b>Keep Session ID</b> to <b>Don't Keep Session ID</b>, if you don't want to keep your session id toggle the option.",
+            "<b>MISC STUFF</b>",
+            "REWORK : Ice monster ability: anti-team implemented and crystals will now push hitting an animal.",
+            "REWORK & TEST : Black Dragon reworked, reworks with milestones, Overlord Sirius deleted (as a temporary test)",
+            "TEST : Testing a new tailbite system.",
+            "MISC : Reskinned mushrooms and mushroom bush",
+            "MISC : Central Lava Biome restored.",
+            "MISC : Reverted Phoenix to Pre-OBD update state (with fire duration nerfed)",
+            "MISC : Reverted Falcon, stun replaced with bleed.",
+            "BUFF : Buffed shared xp damage requirement for anti steal from 6% to 1%",
+            "BUFF : AI's now give water when eaten.",
+            "BUFF : Fireballs now pierce through multiple animals.",
+            "NERF : Same tier boost from anti steal shared xp is reduced from 5x to 1.25x (when you kill someone which xp will be shared by damage, if you were that same tier or higher you'd get a 5x boost in the shared xp damage calculation)",
+            "NERF : Health regen reduced from small healstones",
+            "NERF : Speed nerf for animals outside their home biome changed to 20% (prev 10%)",
+            "FIX : Fixed a bug which could make you waste xp.",
+            "FIX : An old error in code that nerfed Polar Bear health by 30% (for some reason)",
+            "FIX : Fixed steam clouds not appearing in jungle.",
+            "FIX : Kingfisher is restored.",
+            "FIX : A bug about the BD speed in their own biome (BD was not considered to be in the same biome.)",
+            "FIX : Issue with halloween animals not actually being able to appear",
+            "FIX : Lava/Infernal Lava animals are not affected anymore by speed nerf in land.",
+            "FIX : Octopus cannot go inside hole while using ability",
+            "FIX : Lava & jungle monster ability anti-team calibration.",
+            "BUFF : Healing in holes is now 20% less (prev 50% less)",
+            "BUFF & MISC : Bies damage ability has been buffed, added anti-teaming for bies ability.",
+            "BUFF: TREX speed in water buffed by 15%+",
+            "<b>ICE MONSTER</b>",
+            "BUFF : Ice monster can climb stones, also ice monster ability won't slow him down now.",
+            "NERF : Ice Monster's crystal projectiles freeze less upon impact.",
+            "NERF : Ice monster's crystal projetile speed is slower.",
+            "NERF & BUFF : Ice monster ability recharge takes longer (+1.5s), to balance we buffed ice monster's crystal to deal 45% more damage.",
+            "<b>SEA MONSTER</b>",
+            "NERF & BUFF : Removed original 7.5M XP buff unlocking 1.5x health, replaced by 10% larger FOV.",
+            "FIX : Sea monster losing way too much air in arctic ocean holes.",
+            "<b>DINO MONSTER</b>",
+            "BUFF : Dino Monster has 1.25x more health",
+            "NERF : Dino Monster speed on ability start is reduced.",
+            "NERF : Dino Monster stuns less animals which just landed.",
+            "NERF : Dino Monster throw distance is reduced.",
+            "<b>YETI</b>",
+            "NERF & REWORK : Smaller ability range and less damage if yeti has been using ability for less than a second",
+            "REWORK : Ability range depends on the size of the animal.",
+            "REWORK : Yeti will disguise itself on release.",
+            "FIX : Yeti not being able to dive while using ability."
+        ]
+    },
+    {
+        "title": "Bug Fixes",
+        "date": 1711898797952,
+        "description": [
+            "FIX: Lava Monster not being able to rotate after forced landing.",
+            "FIX: Fixed a server freeze caused by Giant Flying Fox",
+            "NERF: Ostrich damage nerfed."
+        ]
+    },
+    {
+        "title": "Balancing Changes",
+        "date": 1711599545408,
+        "description": [
+            "TEMP: Disabled Kingfisher to prevent servers from getting frozen due to a major bug.",
+            "CHANGE: BD isn't affected by meteorite knockback in arena.",
+            "CHANGE: After being pulled by a sinkhole, you gain immunity to it for some time!",
+            "CHANGE: Snowy Owl can land manually (if you click twice)",
+            "BUFF: T-Rex can climb hills while using his ability.",
+            "NERF: Alpha T-Rex can't grab diving prey anymore. In exchange it can climb hills at all times.",
+            "NERF: OBD damage is heavily nerfed in arena (you have two skills, why should you have the same damage?)",
+            "NERF: Lava Monster can't land precisely now.",
+            "NERF: On fire duration from the dragon fireball is now reduced by 90%",
+            "NERF: Giant Flying Fox and Snowy Owl can't grab Lion's Mane Jellyfish anymore.",
+            "NERF: Gorilla stun duration is reduced.",
+            "FIX: Snowy Owl being able to grab underwater prey."
+        ]
+    },
+    {
+        "title": "Behind the scenes",
+        "date": 1710699811838,
+        "description": [
+            "Revamped a lot of code stuff",
+            "New UI (this one is probably gonna stay)",
+            "Better captcha",
+            "Gameplay stuff is coming soon. Make sure to tune in our <a href=\"https://discord.gg/roams-io-1064222211537379388\" target=\"_blank\">discord</a> to see more sneakpeeks!"
+        ]
+    }
+]
